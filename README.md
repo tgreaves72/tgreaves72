@@ -4,9 +4,9 @@ I study computer science at UNC–Chapel Hill. I build APIs that sync data acros
 
 [Visit my portfolio](https://opal.ils.unc.edu/~tgreaves/home/)
 
-## [JankBot](https://github.com/tgreaves72/JankBot)
+## [ManaScribe](https://github.com/tgreaves72/JankBot)
 
-I built JankBot to answer questions like “Can I build a Teysa Karlov Commander deck for $75?” A local model interprets the request. My Node.js server ranks Magic cards from Scryfall. It checks that the list has 100 eligible cards within the commander’s color identity, respects copy limits, and stays within budget at tracked prices.
+I built ManaScribe to answer questions like “Can I build a Teysa Karlov Commander deck for $75?” A local model interprets the request. My Node.js server ranks Magic cards from Scryfall. It checks that the list has 100 eligible cards within the commander’s color identity, respects copy limits, and stays within budget at tracked prices.
 
 [See the $20 deck-building test](https://github.com/tgreaves72/JankBot/blob/eb08aa8d58b1a3e7168cf11d7b702b23b59943b0/test/workspace.test.js#L66-L72) · [Read the benchmarks behind my model choice](https://github.com/tgreaves72/JankBot/blob/main/docs/model-benchmark.md)
 
