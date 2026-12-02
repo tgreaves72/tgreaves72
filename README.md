@@ -2,7 +2,7 @@
 
 I study computer science at UNC–Chapel Hill. I build APIs that sync data across devices and tools that run AI models locally. I’m looking for a backend, applied AI, or software engineering internship.
 
-[Visit my portfolio](https://opal.ils.unc.edu/~tgreaves/home/)
+[Visit my portfolio](https://tylergreaves.com)
 
 ## [ManaScribe](https://tylergreaves.com/manascribe/)
 
